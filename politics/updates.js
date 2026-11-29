@@ -184,3 +184,38 @@ window.POLITICS.addUpdate({
     { title: "ANC faces coalition scramble after electoral rout as control of key metros slips away", publisher: "Daily Maverick", url: "https://www.dailymaverick.co.za/article/2026-11-07-anc-faces-coalition-scramble-after-electoral-rout-as-control-of-key-metros-slips-away/", date: "2026-11-07" }
   ]
 });
+
+window.POLITICS.addUpdate({
+  id: "tw-2026-11-29-local-elections",
+  unit: "tw",
+  date: "2026-11-29",
+  title: "Local elections: the DPP doubles its count and takes Taichung, the KMT holds Taipei",
+  md:
+    "The opposition Kuomintang (KMT) won 11 of the 22 mayor and county magistrate races in Taiwan's local elections on 28 November, President Lai Ching-te's Democratic Progressive Party (DPP) 10, and an independent backed by the KMT and the Taiwan People's Party (TPP) one, The Spokesman-Review (Bloomberg) reported when counting ended. The DPP had won only five in 2022, when the KMT took 14. The DPP's Ho Hsin-chun flipped Taichung, defeating the KMT's Johnny Chiang, and the DPP held Kaohsiung and Tainan, Focus Taiwan reported.\n\n" +
+    "In Taipei, the KMT's Chiang Wan-an won a second term with about 54% of the vote against the DPP's Puma Shen, who conceded, according to RTI's count and Al Jazeera. The KMT also held New Taipei, where former deputy mayor Lee Szu-chuan was elected, RTI reported, and Taoyuan, where Chang San-cheng was re-elected. KMT chairwoman Cheng Li-wun said narrow margins in Hualien and Yunlin could justify recounts.\n\n" +
+    "Lai thanked the civil servants who ran the vote and congratulated the winners, Focus Taiwan reported. Cheng promised a review in every city, county and constituency and said the party had to start preparing at once for the 2028 presidential and legislative elections. Bloomberg wrote that the rebound may give Lai some solace midway through his first term, despite losing the capital; Lai is expected to run again in 2028, and outgoing Taichung mayor Lu Shiow-yen is seen as a possible KMT frontrunner.",
+  sources: [
+    { title: "Taiwan's ruling party flips key city in decade-best local vote", publisher: "The Spokesman-Review (Bloomberg)", url: "https://www.spokesman.com/stories/2026/nov/28/taiwans-ruling-party-flips-key-city-in-decade-best/", date: "2026-11-28" },
+    { title: "Lai hails democratic process; KMT pledges self-review after local elections", publisher: "Focus Taiwan", url: "https://focustaiwan.tw/politics/202611290002", date: "2026-11-29" },
+    { title: "Taiwan local elections live results", publisher: "Focus Taiwan", url: "https://focustaiwan.tw/politics/202611285002", date: "2026-11-28" },
+    { title: "Election Results: 2026 Taiwan Local Elections", publisher: "Radio Taiwan International", url: "https://election2026.rti.org.tw/en/results.html", date: "2026-11-28" },
+    { title: "Taiwan opposition party wins re-election in Taipei mayoral race", publisher: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race", date: "2026-11-28" },
+    { title: "Party leaders respond to Taiwan local election results", publisher: "Taiwan News", url: "https://www.taiwannews.com.tw/news/6482261", date: "2026-11-29" }
+  ]
+});
+
+window.POLITICS.addUpdate({
+  id: "au-2026-11-29-victoria",
+  unit: "au",
+  date: "2026-11-29",
+  title: "Victoria: the Coalition wins in a landslide, ending 12 years of Labor government",
+  md:
+    "The Liberal–National Coalition won Victoria's state election on 28 November in a landslide, ending 12 years of Labor government, ABC News reported. Liberal leader Jess Wilson will become Victoria's 51st premier and the first woman elected to the job at a state election. Premier Ben Carroll, who replaced Jacinta Allan as Labor leader in July, lost his own seat, the ABC reported.\n\n" +
+    "The Victorian Electoral Commission has not yet declared any seats, and the ABC's projections were still moving on 29 November, with many seats in doubt. Labor was on track for only a handful of seats in the 88-seat Legislative Assembly, and the Greens, who won Preston, could finish with more seats than Labor and become the official opposition, the first time that would happen in any Australian parliament, the ABC reported.\n\n" +
+    "One Nation, which polled above 20% before the vote, was ahead in several Labor-held seats in Melbourne's outer west and north, including Melton, Sunbury and Lara, but its state leader Warren Pickering was not expected to win Pakenham, according to the ABC's count. How many seats One Nation finally wins, and who leads the opposition, will depend on preference counts expected to take days.",
+  sources: [
+    { title: "Victorian election 2026 updates: Coalition wins in landslide, Labor faces wipe-out after 12 years in power", publisher: "ABC News", url: "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038", date: "2026-11-28" },
+    { title: "Victorian election results: Jess Wilson begins work as count casts uncertainty over Labor opposition", publisher: "ABC News", url: "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988", date: "2026-11-29" },
+    { title: "Victorian Election 2026 Live Results", publisher: "ABC News", url: "https://www.abc.net.au/news/elections/vic/2026/results", date: "2026-11-29" }
+  ]
+});
